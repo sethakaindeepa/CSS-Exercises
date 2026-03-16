@@ -1,0 +1,60 @@
+section{
+    width: 1000px;
+    height: 500px;
+    border: 5px solid black;
+
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+section > div{
+    border: 1px solid black;
+}
+
+section > div:first-child{
+    background-color: red;
+}
+
+section > div:nth-child(2){
+    background-color: green;
+}
+
+section > div:nth-child(3){
+    background-color: orangered;
+}
+
+section > div:nth-child(4){
+    background-color: purple;
+}
+
+section > div:nth-child(5){
+    background-color: deeppink;
+}
+
+section > div:nth-child(6){
+    background-color: blue;
+}
+
+section > div:nth-child(7){
+    background-color: darkred;
+}
+
+section > div:nth-child(8){
+    background-color: plum;
+}
+
+section > div:nth-child(9){
+    background-color: darkblue;
+}
+
+section > div:nth-child(10){
+    background-color: yellow;
+}
+
+section > div:nth-child(11){
+    background-color: lightseagreen;
+}
+
+section > div:nth-child(12){
+    background-color: lightblue;
+}
